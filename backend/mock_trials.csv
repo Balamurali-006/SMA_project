@@ -1,0 +1,16 @@
+trial_id,title,condition,inclusion_criteria,exclusion_criteria,location,status
+NCT-6491-00,Phase I Study for Asthma,Asthma,"{""min_age"": 18, ""max_age"": 54, ""condition"": ""Asthma""}","{""medications"": [""advair""]}",Philadelphia,Not yet recruiting
+NCT-6464-01,Phase I Study for Hypertension,Hypertension,"{""min_age"": 25, ""max_age"": 46, ""condition"": ""Hypertension""}","{""medications"": []}",Houston,Not yet recruiting
+NCT-4746-02,Phase I Study for Crohn's Disease,Crohn's Disease,"{""min_age"": 18, ""max_age"": 43, ""condition"": ""Crohn's Disease""}","{""medications"": []}",New York,Not yet recruiting
+NCT-6687-03,Phase II Study for Psoriasis,Psoriasis,"{""min_age"": 30, ""max_age"": 51, ""condition"": ""Psoriasis""}","{""medications"": []}",Dallas,Recruiting
+NCT-6479-04,Phase I Study for Psoriasis,Psoriasis,"{""min_age"": 30, ""max_age"": 62, ""condition"": ""Psoriasis""}","{""medications"": [""humira""]}",Phoenix,"Active, not recruiting"
+NCT-9952-05,Phase I Study for Hypertension,Hypertension,"{""min_age"": 30, ""max_age"": 64, ""condition"": ""Hypertension""}","{""medications"": [""metoprolol""]}",Phoenix,"Active, not recruiting"
+NCT-8510-06,Phase II Study for Psoriasis,Psoriasis,"{""min_age"": 40, ""max_age"": 60, ""condition"": ""Psoriasis""}","{""medications"": [""stelara""]}",San Antonio,Not yet recruiting
+NCT-1562-07,Phase II Study for Asthma,Asthma,"{""min_age"": 40, ""max_age"": 63, ""condition"": ""Asthma""}","{""medications"": []}",Chennai,Recruiting
+NCT-6406-08,Phase I Study for Type 2 Diabetes,Type 2 Diabetes,"{""min_age"": 40, ""max_age"": 78, ""condition"": ""Type 2 Diabetes""}","{""medications"": [""insulin""]}",Dallas,"Active, not recruiting"
+NCT-8565-09,Phase III Study for Crohn's Disease,Crohn's Disease,"{""min_age"": 30, ""max_age"": 58, ""condition"": ""Crohn's Disease""}","{""medications"": [""remicade""]}",San Jose,Recruiting
+NCT-3006-10,Phase I Study for Type 2 Diabetes,Type 2 Diabetes,"{""min_age"": 25, ""max_age"": 53, ""condition"": ""Type 2 Diabetes""}","{""medications"": []}",San Diego,"Active, not recruiting"
+NCT-5152-11,Phase I Study for Crohn's Disease,Crohn's Disease,"{""min_age"": 18, ""max_age"": 54, ""condition"": ""Crohn's Disease""}","{""medications"": [""prednisone""]}",Houston,Not yet recruiting
+NCT-3250-12,Phase I Study for Hypertension,Hypertension,"{""min_age"": 18, ""max_age"": 53, ""condition"": ""Hypertension""}","{""medications"": [""metoprolol"", ""losartan""]}",Los Angeles,"Active, not recruiting"
+NCT-2555-13,Phase II Study for Multiple Sclerosis,Multiple Sclerosis,"{""min_age"": 18, ""max_age"": 54, ""condition"": ""Multiple Sclerosis""}","{""medications"": [""copaxone""]}",Chennai,Not yet recruiting
+NCT-2683-14,Phase III Study for Hypertension,Hypertension,"{""min_age"": 30, ""max_age"": 69, ""condition"": ""Hypertension""}","{""medications"": [""metoprolol"", ""losartan""]}",Dallas,Not yet recruiting

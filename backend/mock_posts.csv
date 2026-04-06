@@ -1,0 +1,201 @@
+post_id,user_id,platform,text,timestamp,location
+P_0000,anon_d58e632f,Forum,Just got diagnosed with Asthma. I'm from San Antonio. Feeling overwhelmed by the chest tightness. Started advair today.,2025-08-20T02:52:09.109287,San Antonio
+P_0001,anon_a03f14c0,Forum,I'm a 24yo dealing with Type 2 Diabetes. The blur vision and thirsty are getting unbearable.,2026-02-27T14:52:09.109433,Phoenix
+P_0002,anon_b2c226ef,Reddit,Being treated for Asthma. Does symbicort really help with chest tightness? I can't take this anymore.,2025-07-01T02:52:09.109526,
+P_0003,anon_8acece5b,Forum,"Hello from San Diego! I've been managing my Multiple Sclerosis for years, mostly struggling with tingling. Considering switching to copaxone.",2026-02-20T03:52:09.109587,San Diego
+P_0004,anon_0578993e,Forum,Being treated for Type 2 Diabetes. Does insulin really help with weight loss? I can't take this anymore.,2025-12-20T11:52:09.109642,Chicago
+P_0005,anon_04b88f0e,Reddit,I'm a 46yo dealing with Multiple Sclerosis. The tingling and vision problems are getting unbearable.,2026-03-25T19:52:09.109705,New York
+P_0006,anon_09524d1f,Reddit,"Anyone else taking cosentyx for Psoriasis? I feel terrible today, dealing with soreness.",2025-07-31T07:52:09.109756,Chennai
+P_0007,anon_5f1cc078,Twitter,I'm a 28yo dealing with Crohn's Disease. The malnutrition and fatigue are getting unbearable.,2025-11-05T01:52:09.109800,Chicago
+P_0008,anon_c4c2fcc4,Forum,"Anyone else taking ozempic for Type 2 Diabetes? I feel terrible today, dealing with blur vision.",2025-07-30T16:52:09.109843,Los Angeles
+P_0009,anon_91649ed1,Reddit,"Hello from San Diego! I've been managing my Psoriasis for years, mostly struggling with red patches. Considering switching to humira.",2025-08-12T07:52:09.109886,San Diego
+P_0010,anon_23c920bb,Forum,Being treated for Crohn's Disease. Does prednisone really help with weight loss? I can't take this anymore.,2025-11-01T17:52:09.109929,Philadelphia
+P_0011,anon_32867d30,Forum,Being treated for Asthma. Does advair really help with shortness of breath? I can't take this anymore.,2025-12-23T08:52:09.109959,Dallas
+P_0012,anon_317028cb,Reddit,Being treated for Type 2 Diabetes. Does metformin really help with thirsty? I can't take this anymore.,2025-08-07T02:52:09.109986,Dallas
+P_0013,anon_2b58c08c,Twitter,Being treated for Rheumatoid Arthritis. Does humira really help with joint pain? I can't take this anymore.,2025-12-23T14:52:09.110012,Chennai
+P_0014,anon_652ef43a,Forum,Being treated for Rheumatoid Arthritis. Does methotrexate really help with stiffness? I can't take this anymore.,2025-10-19T19:52:09.110039,San Antonio
+P_0015,anon_742d23c3,Twitter,Just got diagnosed with Crohn's Disease. I'm from Phoenix. Feeling overwhelmed by the weight loss. Started remicade today.,2025-04-25T13:52:09.110065,Phoenix
+P_0016,anon_4ccaea47,Twitter,"Anyone else taking prednisone for Crohn's Disease? I feel terrible today, dealing with fatigue.",2025-07-18T20:52:09.110097,
+P_0017,anon_9215ed01,Forum,Just got diagnosed with Rheumatoid Arthritis. I'm from London. Feeling overwhelmed by the swelling. Started enbrel today.,2025-08-06T23:52:09.110129,London
+P_0018,anon_950de39b,Reddit,"Hello from New York! I've been managing my Multiple Sclerosis for years, mostly struggling with fatigue. Considering switching to tecfidera.",2025-11-09T12:52:09.110201,New York
+P_0019,anon_62e05054,Forum,"Anyone else taking mesalamine for Crohn's Disease? I feel terrible today, dealing with weight loss.",2025-07-22T17:52:09.110229,San Antonio
+P_0020,anon_d8ff3f5c,Forum,Being treated for Rheumatoid Arthritis. Does humira really help with fatigue? I can't take this anymore.,2025-06-21T03:52:09.110256,
+P_0021,anon_e513fcb3,Twitter,I'm a 78yo dealing with Psoriasis. The soreness and itching are getting unbearable.,2026-02-27T12:52:09.110284,Chennai
+P_0022,anon_e981c14d,Reddit,Being treated for Type 2 Diabetes. Does glipizide really help with thirsty? I can't take this anymore.,2026-04-01T08:52:09.110324,Phoenix
+P_0023,anon_404927cf,Forum,"Anyone else taking copaxone for Multiple Sclerosis? I feel terrible today, dealing with numbness.",2025-10-28T19:52:09.110362,New York
+P_0024,anon_dc8e56a8,Forum,"Anyone else taking tecfidera for Multiple Sclerosis? I feel terrible today, dealing with walking difficulties.",2025-09-26T08:52:09.110410,Philadelphia
+P_0025,anon_713c739d,Twitter,Just got diagnosed with Crohn's Disease. I'm from Philadelphia. Feeling overwhelmed by the fatigue. Started remicade today.,2025-07-16T11:52:09.110464,Philadelphia
+P_0026,anon_17220f26,Reddit,"Hello from Los Angeles! I've been managing my Hypertension for years, mostly struggling with nosebleeds. Considering switching to metoprolol.",2025-10-14T19:52:09.110514,Los Angeles
+P_0027,anon_4777c5e8,Reddit,Being treated for Type 2 Diabetes. Does glipizide really help with frequent urination? I can't take this anymore.,2026-03-24T11:52:09.110563,Houston
+P_0028,anon_48795661,Reddit,I'm a 36yo dealing with Crohn's Disease. The abdominal pain and severe diarrhea are getting unbearable.,2026-02-03T21:52:09.110611,Phoenix
+P_0029,anon_f2c5a853,Twitter,Just got diagnosed with Type 2 Diabetes. I'm from New York. Feeling overwhelmed by the weight loss. Started glipizide today.,2026-03-12T00:52:09.110659,New York
+P_0030,anon_1af3c47c,Forum,Being treated for Asthma. Does symbicort really help with shortness of breath? I can't take this anymore.,2026-01-21T05:52:09.110709,
+P_0031,anon_02845d28,Twitter,"Anyone else taking humira for Rheumatoid Arthritis? I feel terrible today, dealing with fatigue.",2026-03-29T05:52:09.110752,
+P_0032,anon_8a35e6e7,Reddit,"Anyone else taking albuterol for Asthma? I feel terrible today, dealing with chest tightness.",2025-07-22T06:52:09.110804,New York
+P_0033,anon_d0b89db5,Reddit,"Hello from London! I've been managing my Crohn's Disease for years, mostly struggling with severe diarrhea. Considering switching to mesalamine.",2025-10-08T15:52:09.110849,London
+P_0034,anon_899d35cb,Twitter,Just got diagnosed with Crohn's Disease. I'm from Phoenix. Feeling overwhelmed by the severe diarrhea. Started prednisone today.,2025-11-21T11:52:09.110890,
+P_0035,anon_af32578e,Reddit,Just got diagnosed with Asthma. I'm from San Diego. Feeling overwhelmed by the coughing. Started prednisone today.,2025-06-26T16:52:09.110972,San Diego
+P_0036,anon_0a9f4c81,Reddit,"Hello from San Diego! I've been managing my Crohn's Disease for years, mostly struggling with abdominal pain. Considering switching to prednisone.",2026-03-10T22:52:09.111022,San Diego
+P_0037,anon_874df634,Twitter,I'm a 71yo dealing with Crohn's Disease. The fatigue and abdominal pain are getting unbearable.,2025-11-27T05:52:09.111073,Philadelphia
+P_0038,anon_fc9970c4,Reddit,"Hello from Chennai! I've been managing my Asthma for years, mostly struggling with shortness of breath. Considering switching to symbicort.",2025-08-04T15:52:09.111118,
+P_0039,anon_ead11734,Twitter,Being treated for Asthma. Does symbicort really help with chest tightness? I can't take this anymore.,2025-08-02T19:52:09.111210,New York
+P_0040,anon_7185568f,Forum,I'm a 63yo dealing with Rheumatoid Arthritis. The fatigue and swelling are getting unbearable.,2025-10-11T10:52:09.111262,
+P_0041,anon_e4df0e9f,Forum,"Anyone else taking remicade for Crohn's Disease? I feel terrible today, dealing with weight loss.",2025-06-22T10:52:09.111314,
+P_0042,anon_38a71146,Reddit,"Anyone else taking amlodipine for Hypertension? I feel terrible today, dealing with shortness of breath.",2026-02-10T21:52:09.111356,San Antonio
+P_0043,anon_e68ad426,Twitter,Just got diagnosed with Multiple Sclerosis. I'm from Philadelphia. Feeling overwhelmed by the numbness. Started tysabri today.,2025-10-23T14:52:09.111398,
+P_0044,anon_aea0ca0a,Reddit,I'm a 40yo dealing with Multiple Sclerosis. The walking difficulties and walking difficulties are getting unbearable.,2025-05-15T23:52:09.111439,Philadelphia
+P_0045,anon_9a1accf0,Forum,Being treated for Psoriasis. Does stelara really help with dry skin? I can't take this anymore.,2026-01-15T07:52:09.111517,San Antonio
+P_0046,anon_eb0d9dd0,Forum,I'm a 72yo dealing with Rheumatoid Arthritis. The joint pain and joint pain are getting unbearable.,2025-04-13T19:52:09.111568,Philadelphia
+P_0047,anon_e9f8f48d,Reddit,"Anyone else taking plaquenil for Rheumatoid Arthritis? I feel terrible today, dealing with swelling.",2025-10-08T17:52:09.111617,
+P_0048,anon_1325d5d2,Reddit,"Hello from Los Angeles! I've been managing my Hypertension for years, mostly struggling with dizziness. Considering switching to losartan.",2025-04-06T01:52:09.111662,Los Angeles
+P_0049,anon_52f7f5f3,Forum,"Anyone else taking cosentyx for Psoriasis? I feel terrible today, dealing with red patches.",2025-12-01T22:52:09.111711,Chicago
+P_0050,anon_99b1c10f,Twitter,"Hello from Chennai! I've been managing my Asthma for years, mostly struggling with chest tightness. Considering switching to symbicort.",2026-01-04T02:52:09.111763,Chennai
+P_0051,anon_1f68592f,Twitter,Just got diagnosed with Multiple Sclerosis. I'm from Philadelphia. Feeling overwhelmed by the fatigue. Started tysabri today.,2025-05-28T10:52:09.111809,Philadelphia
+P_0052,anon_26033827,Forum,"Anyone else taking symbicort for Asthma? I feel terrible today, dealing with shortness of breath.",2025-09-12T17:52:09.111867,Phoenix
+P_0053,anon_054b7924,Forum,I'm a 62yo dealing with Crohn's Disease. The fatigue and abdominal pain are getting unbearable.,2025-11-09T17:52:09.111923,New York
+P_0054,anon_e00c0aaf,Twitter,Just got diagnosed with Hypertension. I'm from Dallas. Feeling overwhelmed by the dizziness. Started lisinopril today.,2025-06-10T17:52:09.111970,Dallas
+P_0055,anon_87aac48c,Reddit,I'm a 19yo dealing with Psoriasis. The dry skin and red patches are getting unbearable.,2025-05-06T03:52:09.112014,Philadelphia
+P_0056,anon_ad6b9b9a,Reddit,Being treated for Type 2 Diabetes. Does insulin really help with blur vision? I can't take this anymore.,2025-12-04T13:52:09.112059,Chicago
+P_0057,anon_fd3a0aed,Reddit,I'm a 50yo dealing with Asthma. The shortness of breath and coughing are getting unbearable.,2025-08-14T16:52:09.112104,Toronto
+P_0058,anon_dc19d58e,Reddit,Just got diagnosed with Rheumatoid Arthritis. I'm from Phoenix. Feeling overwhelmed by the swelling. Started plaquenil today.,2025-10-12T01:52:09.112145,Phoenix
+P_0059,anon_22e4e7fd,Reddit,Being treated for Asthma. Does albuterol really help with chest tightness? I can't take this anymore.,2025-05-27T15:52:09.112237,Phoenix
+P_0060,anon_d51feca8,Reddit,"Hello from Chicago! I've been managing my Type 2 Diabetes for years, mostly struggling with weight loss. Considering switching to metformin.",2025-08-13T20:52:09.112279,Chicago
+P_0061,anon_20e941df,Twitter,"Hello from Toronto! I've been managing my Crohn's Disease for years, mostly struggling with malnutrition. Considering switching to remicade.",2025-11-17T02:52:09.112321,
+P_0062,anon_e2401ccd,Reddit,Being treated for Rheumatoid Arthritis. Does methotrexate really help with stiffness? I can't take this anymore.,2026-02-21T03:52:09.112369,
+P_0063,anon_7a11f021,Reddit,"Anyone else taking metformin for Type 2 Diabetes? I feel terrible today, dealing with weight loss.",2026-02-08T02:52:09.112416,Chicago
+P_0064,anon_4ed97db4,Reddit,"Hello from San Jose! I've been managing my Asthma for years, mostly struggling with wheezing. Considering switching to symbicort.",2025-08-02T06:52:09.112473,
+P_0065,anon_f1a261ba,Forum,"Hello from Philadelphia! I've been managing my Multiple Sclerosis for years, mostly struggling with walking difficulties. Considering switching to tysabri.",2025-11-15T10:52:09.112520,
+P_0066,anon_6aeed24e,Twitter,Just got diagnosed with Multiple Sclerosis. I'm from Phoenix. Feeling overwhelmed by the numbness. Started tysabri today.,2025-10-06T04:52:09.112568,Phoenix
+P_0067,anon_d2b5358b,Reddit,Being treated for Asthma. Does advair really help with shortness of breath? I can't take this anymore.,2025-10-03T16:52:09.112625,London
+P_0068,anon_906488dd,Forum,"Hello from San Antonio! I've been managing my Rheumatoid Arthritis for years, mostly struggling with joint pain. Considering switching to enbrel.",2025-12-21T03:52:09.112673,San Antonio
+P_0069,anon_3258594b,Forum,Being treated for Psoriasis. Does stelara really help with itching? I can't take this anymore.,2026-03-19T04:52:09.112728,Philadelphia
+P_0070,anon_58cba94d,Reddit,"Anyone else taking remicade for Crohn's Disease? I feel terrible today, dealing with malnutrition.",2026-02-21T13:52:09.112777,Dallas
+P_0071,anon_501ef186,Forum,"Hello from San Jose! I've been managing my Crohn's Disease for years, mostly struggling with abdominal pain. Considering switching to prednisone.",2025-11-13T22:52:09.112825,
+P_0072,anon_65efc752,Forum,Being treated for Asthma. Does symbicort really help with shortness of breath? I can't take this anymore.,2025-04-26T22:52:09.112877,San Jose
+P_0073,anon_dbd2973d,Reddit,Just got diagnosed with Multiple Sclerosis. I'm from London. Feeling overwhelmed by the fatigue. Started copaxone today.,2026-03-22T16:52:09.112922,
+P_0074,anon_40c5b010,Reddit,Just got diagnosed with Hypertension. I'm from Dallas. Feeling overwhelmed by the dizziness. Started lisinopril today.,2025-04-07T22:52:09.112965,Dallas
+P_0075,anon_d4e6320c,Reddit,I'm a 36yo dealing with Rheumatoid Arthritis. The stiffness and swelling are getting unbearable.,2025-06-24T20:52:09.113012,Phoenix
+P_0076,anon_bd0d601a,Forum,Being treated for Type 2 Diabetes. Does ozempic really help with fatigue? I can't take this anymore.,2025-06-16T22:52:09.113055,Chennai
+P_0077,anon_7842683e,Forum,"Anyone else taking metoprolol for Hypertension? I feel terrible today, dealing with headaches.",2025-06-29T00:52:09.113107,
+P_0078,anon_803d7f8d,Reddit,Just got diagnosed with Rheumatoid Arthritis. I'm from London. Feeling overwhelmed by the fatigue. Started methotrexate today.,2025-08-04T23:52:09.113196,
+P_0079,anon_9fab8c6a,Reddit,I'm a 51yo dealing with Asthma. The wheezing and shortness of breath are getting unbearable.,2025-09-17T15:52:09.113245,Houston
+P_0080,anon_0cf1853d,Twitter,I'm a 20yo dealing with Crohn's Disease. The severe diarrhea and malnutrition are getting unbearable.,2025-07-31T22:52:09.113283,New York
+P_0081,anon_30bb346a,Forum,"Anyone else taking metformin for Type 2 Diabetes? I feel terrible today, dealing with fatigue.",2025-06-21T12:52:09.113327,Chennai
+P_0082,anon_b7dc172f,Forum,Being treated for Multiple Sclerosis. Does copaxone really help with fatigue? I can't take this anymore.,2025-08-11T15:52:09.113371,New York
+P_0083,anon_85bf4745,Twitter,Just got diagnosed with Rheumatoid Arthritis. I'm from San Diego. Feeling overwhelmed by the joint pain. Started enbrel today.,2025-05-29T02:52:09.113427,San Diego
+P_0084,anon_b5567b4a,Reddit,"Hello from Chicago! I've been managing my Hypertension for years, mostly struggling with headaches. Considering switching to amlodipine.",2025-05-30T14:52:09.113473,Chicago
+P_0085,anon_b0ec1cb3,Twitter,"Hello from San Diego! I've been managing my Multiple Sclerosis for years, mostly struggling with numbness. Considering switching to ocrevus.",2025-05-16T17:52:09.113544,San Diego
+P_0086,anon_01484350,Forum,Being treated for Rheumatoid Arthritis. Does plaquenil really help with stiffness? I can't take this anymore.,2025-07-25T05:52:09.113591,London
+P_0087,anon_37f3505a,Twitter,"Hello from Toronto! I've been managing my Crohn's Disease for years, mostly struggling with abdominal pain. Considering switching to remicade.",2026-01-30T01:52:09.113630,
+P_0088,anon_6ba6261f,Reddit,I'm a 66yo dealing with Crohn's Disease. The malnutrition and severe diarrhea are getting unbearable.,2025-04-30T03:52:09.113675,Dallas
+P_0089,anon_ffb7523a,Forum,"Hello from San Jose! I've been managing my Crohn's Disease for years, mostly struggling with weight loss. Considering switching to prednisone.",2025-06-16T04:52:09.113718,San Jose
+P_0090,anon_3b5e403d,Twitter,"Anyone else taking humira for Rheumatoid Arthritis? I feel terrible today, dealing with swelling.",2025-12-13T07:52:09.113765,San Jose
+P_0091,anon_cebe4c8b,Reddit,Just got diagnosed with Psoriasis. I'm from Dallas. Feeling overwhelmed by the itching. Started methotrexate today.,2025-10-16T22:52:09.113807,
+P_0092,anon_3ac7febb,Twitter,"Anyone else taking humira for Crohn's Disease? I feel terrible today, dealing with weight loss.",2025-05-01T05:52:09.113848,
+P_0093,anon_2367312b,Reddit,"Anyone else taking enbrel for Rheumatoid Arthritis? I feel terrible today, dealing with fatigue.",2025-12-25T21:52:09.113900,Chicago
+P_0094,anon_abc334ea,Forum,Just got diagnosed with Rheumatoid Arthritis. I'm from San Jose. Feeling overwhelmed by the swelling. Started methotrexate today.,2025-12-27T02:52:09.113939,San Jose
+P_0095,anon_72828469,Reddit,I'm a 53yo dealing with Rheumatoid Arthritis. The joint pain and joint pain are getting unbearable.,2025-05-09T22:52:09.113981,Los Angeles
+P_0096,anon_1a479554,Reddit,Being treated for Multiple Sclerosis. Does copaxone really help with tingling? I can't take this anymore.,2025-10-18T12:52:09.114019,Chicago
+P_0097,anon_17319b55,Reddit,I'm a 52yo dealing with Rheumatoid Arthritis. The swelling and swelling are getting unbearable.,2025-04-30T20:52:09.114063,
+P_0098,anon_fb11c98a,Reddit,I'm a 67yo dealing with Crohn's Disease. The severe diarrhea and fatigue are getting unbearable.,2025-12-09T22:52:09.114116,
+P_0099,anon_4ef76eef,Twitter,I'm a 36yo dealing with Multiple Sclerosis. The vision problems and fatigue are getting unbearable.,2025-07-24T01:52:09.114206,
+P_0100,anon_719c6cca,Reddit,I'm a 27yo dealing with Type 2 Diabetes. The blur vision and weight loss are getting unbearable.,2025-07-15T04:52:09.114242,
+P_0101,anon_d7ad7a76,Reddit,"Anyone else taking stelara for Psoriasis? I feel terrible today, dealing with red patches.",2026-04-05T13:52:09.114277,New York
+P_0102,anon_0c73859a,Reddit,Being treated for Psoriasis. Does humira really help with itching? I can't take this anymore.,2025-11-29T01:52:09.114309,
+P_0103,anon_fec0f454,Twitter,Being treated for Multiple Sclerosis. Does ocrevus really help with fatigue? I can't take this anymore.,2025-12-20T10:52:09.114335,San Diego
+P_0104,anon_ff2d6ad3,Reddit,"Anyone else taking tysabri for Multiple Sclerosis? I feel terrible today, dealing with vision problems.",2025-09-20T21:52:09.114361,London
+P_0105,anon_f15ddefa,Forum,Just got diagnosed with Hypertension. I'm from San Diego. Feeling overwhelmed by the dizziness. Started lisinopril today.,2025-11-29T08:52:09.114388,
+P_0106,anon_8736a681,Twitter,Just got diagnosed with Multiple Sclerosis. I'm from Houston. Feeling overwhelmed by the vision problems. Started tysabri today.,2025-04-22T09:52:09.114444,Houston
+P_0107,anon_f83877ff,Twitter,Being treated for Crohn's Disease. Does humira really help with weight loss? I can't take this anymore.,2026-02-12T22:52:09.114471,London
+P_0108,anon_7d79db58,Forum,Being treated for Psoriasis. Does methotrexate really help with soreness? I can't take this anymore.,2025-09-11T02:52:09.114497,
+P_0109,anon_6b04464d,Reddit,Being treated for Type 2 Diabetes. Does metformin really help with frequent urination? I can't take this anymore.,2025-09-18T23:52:09.114526,
+P_0110,anon_905b106d,Reddit,I'm a 77yo dealing with Hypertension. The nosebleeds and headaches are getting unbearable.,2026-02-12T06:52:09.114566,Phoenix
+P_0111,anon_7b55f43e,Twitter,"Hello from New York! I've been managing my Rheumatoid Arthritis for years, mostly struggling with joint pain. Considering switching to humira.",2026-01-07T19:52:09.114608,
+P_0112,anon_c6cd0fce,Twitter,"Anyone else taking mesalamine for Crohn's Disease? I feel terrible today, dealing with abdominal pain.",2025-09-08T00:52:09.114650,Chicago
+P_0113,anon_47c3ae6e,Twitter,"Hello from San Antonio! I've been managing my Asthma for years, mostly struggling with wheezing. Considering switching to albuterol.",2026-02-19T07:52:09.114689,
+P_0114,anon_28becc1c,Forum,Just got diagnosed with Type 2 Diabetes. I'm from Phoenix. Feeling overwhelmed by the weight loss. Started glipizide today.,2025-05-22T16:52:09.114730,Phoenix
+P_0115,anon_e5c2d180,Forum,Just got diagnosed with Asthma. I'm from London. Feeling overwhelmed by the wheezing. Started albuterol today.,2025-10-28T09:52:09.114765,London
+P_0116,anon_fc95684e,Reddit,"Anyone else taking metformin for Type 2 Diabetes? I feel terrible today, dealing with blur vision.",2026-03-24T05:52:09.114804,San Jose
+P_0117,anon_107bc40c,Reddit,"Anyone else taking amlodipine for Hypertension? I feel terrible today, dealing with nosebleeds.",2026-04-01T20:52:09.114839,San Antonio
+P_0118,anon_7795862b,Forum,I'm a 42yo dealing with Multiple Sclerosis. The numbness and fatigue are getting unbearable.,2025-12-31T05:52:09.114885,Dallas
+P_0119,anon_842088de,Twitter,Being treated for Psoriasis. Does methotrexate really help with itching? I can't take this anymore.,2025-09-26T12:52:09.114923,Chennai
+P_0120,anon_0e6ba537,Reddit,I'm a 65yo dealing with Hypertension. The headaches and headaches are getting unbearable.,2026-01-05T16:52:09.114968,Los Angeles
+P_0121,anon_af78e585,Reddit,Being treated for Crohn's Disease. Does humira really help with weight loss? I can't take this anymore.,2025-09-29T01:52:09.115008,Los Angeles
+P_0122,anon_abfc6e24,Reddit,"Hello from Houston! I've been managing my Crohn's Disease for years, mostly struggling with severe diarrhea. Considering switching to prednisone.",2025-12-27T10:52:09.115054,Houston
+P_0123,anon_756fbe75,Reddit,"Hello from New York! I've been managing my Psoriasis for years, mostly struggling with red patches. Considering switching to stelara.",2025-04-22T12:52:09.115095,New York
+P_0124,anon_0267c1bf,Twitter,"Anyone else taking symbicort for Asthma? I feel terrible today, dealing with wheezing.",2026-02-24T05:52:09.115131,
+P_0125,anon_64f40081,Twitter,"Anyone else taking tysabri for Multiple Sclerosis? I feel terrible today, dealing with fatigue.",2025-12-16T02:52:09.115200,
+P_0126,anon_f3c2554c,Twitter,I'm a 55yo dealing with Psoriasis. The itching and dry skin are getting unbearable.,2025-07-27T23:52:09.115228,Houston
+P_0127,anon_489a0c02,Reddit,"Anyone else taking cosentyx for Psoriasis? I feel terrible today, dealing with itching.",2025-12-13T16:52:09.115263,
+P_0128,anon_b495473a,Reddit,Just got diagnosed with Crohn's Disease. I'm from Houston. Feeling overwhelmed by the weight loss. Started remicade today.,2025-09-20T05:52:09.115301,Houston
+P_0129,anon_5ac3b267,Twitter,I'm a 80yo dealing with Type 2 Diabetes. The weight loss and thirsty are getting unbearable.,2026-01-16T17:52:09.115339,San Diego
+P_0130,anon_1ba5ff3c,Twitter,"Anyone else taking ozempic for Type 2 Diabetes? I feel terrible today, dealing with frequent urination.",2026-03-18T12:52:09.115378,Phoenix
+P_0131,anon_0ad263d2,Twitter,"Anyone else taking humira for Crohn's Disease? I feel terrible today, dealing with severe diarrhea.",2026-04-01T10:52:09.115444,San Diego
+P_0132,anon_f7988310,Forum,I'm a 44yo dealing with Rheumatoid Arthritis. The fatigue and swelling are getting unbearable.,2025-11-04T18:52:09.115486,Chennai
+P_0133,anon_0d3265e8,Reddit,"Hello from Chennai! I've been managing my Multiple Sclerosis for years, mostly struggling with walking difficulties. Considering switching to copaxone.",2026-01-10T14:52:09.115560,Chennai
+P_0134,anon_8bd97e15,Reddit,Just got diagnosed with Asthma. I'm from Chennai. Feeling overwhelmed by the chest tightness. Started albuterol today.,2025-10-23T11:52:09.115597,Chennai
+P_0135,anon_89e3b8e8,Reddit,I'm a 80yo dealing with Psoriasis. The soreness and itching are getting unbearable.,2025-07-04T08:52:09.115635,Phoenix
+P_0136,anon_51e5e96e,Reddit,I'm a 56yo dealing with Hypertension. The dizziness and dizziness are getting unbearable.,2025-07-09T11:52:09.115676,Dallas
+P_0137,anon_8b600f0f,Forum,I'm a 27yo dealing with Asthma. The wheezing and shortness of breath are getting unbearable.,2025-04-10T16:52:09.115718,New York
+P_0138,anon_ed4836d2,Forum,Being treated for Crohn's Disease. Does prednisone really help with fatigue? I can't take this anymore.,2025-05-29T06:52:09.115754,San Jose
+P_0139,anon_706e05bb,Forum,I'm a 41yo dealing with Type 2 Diabetes. The blur vision and fatigue are getting unbearable.,2025-05-24T07:52:09.115792,San Diego
+P_0140,anon_002cc1dc,Twitter,"Anyone else taking methotrexate for Psoriasis? I feel terrible today, dealing with itching.",2025-08-12T16:52:09.115833,Chennai
+P_0141,anon_c382c81b,Twitter,"Anyone else taking losartan for Hypertension? I feel terrible today, dealing with headaches.",2025-12-26T10:52:09.115885,
+P_0142,anon_85cc3815,Forum,Being treated for Rheumatoid Arthritis. Does methotrexate really help with fatigue? I can't take this anymore.,2026-01-17T19:52:09.115914,Toronto
+P_0143,anon_594fb837,Forum,"Hello from London! I've been managing my Crohn's Disease for years, mostly struggling with malnutrition. Considering switching to humira.",2025-06-17T02:52:09.115941,London
+P_0144,anon_53b55bcb,Forum,Being treated for Rheumatoid Arthritis. Does humira really help with stiffness? I can't take this anymore.,2026-01-04T13:52:09.115967,Los Angeles
+P_0145,anon_2388f11a,Reddit,I'm a 30yo dealing with Multiple Sclerosis. The fatigue and fatigue are getting unbearable.,2025-05-08T18:52:09.115995,
+P_0146,anon_cbc7b225,Forum,Being treated for Multiple Sclerosis. Does tecfidera really help with tingling? I can't take this anymore.,2025-06-22T19:52:09.116036,Dallas
+P_0147,anon_74a53d7d,Twitter,"Hello from Chennai! I've been managing my Asthma for years, mostly struggling with shortness of breath. Considering switching to advair.",2025-07-07T10:52:09.116078,Chennai
+P_0148,anon_37abac81,Forum,"Anyone else taking humira for Rheumatoid Arthritis? I feel terrible today, dealing with swelling.",2025-07-02T03:52:09.116114,
+P_0149,anon_4e54e214,Twitter,"Hello from Dallas! I've been managing my Hypertension for years, mostly struggling with dizziness. Considering switching to amlodipine.",2025-06-29T20:52:09.116206,Dallas
+P_0150,anon_1004469a,Reddit,"Anyone else taking humira for Rheumatoid Arthritis? I feel terrible today, dealing with joint pain.",2025-10-28T22:52:09.116251,
+P_0151,anon_34fb7a23,Twitter,I'm a 57yo dealing with Asthma. The chest tightness and chest tightness are getting unbearable.,2025-10-02T12:52:09.116293,
+P_0152,anon_8c3daa71,Twitter,Just got diagnosed with Hypertension. I'm from Toronto. Feeling overwhelmed by the nosebleeds. Started amlodipine today.,2025-12-24T13:52:09.116336,Toronto
+P_0153,anon_3b76dccf,Reddit,I'm a 74yo dealing with Psoriasis. The red patches and red patches are getting unbearable.,2025-06-05T10:52:09.116376,
+P_0154,anon_5043f55b,Reddit,"Hello from Philadelphia! I've been managing my Psoriasis for years, mostly struggling with itching. Considering switching to humira.",2026-02-22T04:52:09.116448,Philadelphia
+P_0155,anon_4c5bcd49,Forum,Just got diagnosed with Type 2 Diabetes. I'm from London. Feeling overwhelmed by the blur vision. Started ozempic today.,2026-01-14T19:52:09.116494,London
+P_0156,anon_a18ddc75,Reddit,I'm a 74yo dealing with Psoriasis. The red patches and red patches are getting unbearable.,2025-08-23T18:52:09.116539,Chennai
+P_0157,anon_2cc69b59,Reddit,Being treated for Crohn's Disease. Does mesalamine really help with abdominal pain? I can't take this anymore.,2026-02-17T05:52:09.116581,
+P_0158,anon_aac85800,Reddit,I'm a 71yo dealing with Multiple Sclerosis. The vision problems and walking difficulties are getting unbearable.,2025-06-13T07:52:09.116621,
+P_0159,anon_0031c426,Forum,I'm a 55yo dealing with Asthma. The coughing and shortness of breath are getting unbearable.,2025-09-21T04:52:09.116669,London
+P_0160,anon_e12399a7,Forum,"Anyone else taking cosentyx for Psoriasis? I feel terrible today, dealing with dry skin.",2025-10-04T02:52:09.116703,
+P_0161,anon_e065ef30,Reddit,I'm a 27yo dealing with Crohn's Disease. The malnutrition and abdominal pain are getting unbearable.,2025-06-22T14:52:09.116749,
+P_0162,anon_81ba8343,Forum,Being treated for Hypertension. Does lisinopril really help with nosebleeds? I can't take this anymore.,2025-11-08T14:52:09.116785,
+P_0163,anon_1caf863c,Forum,"Hello from Chicago! I've been managing my Asthma for years, mostly struggling with shortness of breath. Considering switching to advair.",2025-05-10T15:52:09.116824,Chicago
+P_0164,anon_917f2508,Twitter,I'm a 58yo dealing with Asthma. The chest tightness and wheezing are getting unbearable.,2025-10-17T02:52:09.116863,
+P_0165,anon_055507b2,Forum,"Hello from San Antonio! I've been managing my Hypertension for years, mostly struggling with headaches. Considering switching to lisinopril.",2026-02-22T14:52:09.116914,San Antonio
+P_0166,anon_2701faa7,Forum,I'm a 34yo dealing with Psoriasis. The red patches and itching are getting unbearable.,2026-03-31T03:52:09.116958,
+P_0167,anon_548924b6,Forum,"Anyone else taking tysabri for Multiple Sclerosis? I feel terrible today, dealing with numbness.",2025-04-07T14:52:09.117000,London
+P_0168,anon_e546307f,Twitter,I'm a 78yo dealing with Multiple Sclerosis. The walking difficulties and tingling are getting unbearable.,2025-07-19T13:52:09.117036,Houston
+P_0169,anon_7538f6f8,Reddit,Just got diagnosed with Multiple Sclerosis. I'm from Houston. Feeling overwhelmed by the fatigue. Started copaxone today.,2026-03-31T04:52:09.117073,Houston
+P_0170,anon_d1f936f0,Twitter,I'm a 73yo dealing with Crohn's Disease. The abdominal pain and fatigue are getting unbearable.,2026-02-20T23:52:09.117119,Toronto
+P_0171,anon_87727c31,Forum,Just got diagnosed with Psoriasis. I'm from New York. Feeling overwhelmed by the dry skin. Started cosentyx today.,2025-08-06T19:52:09.117216,New York
+P_0172,anon_adf3a074,Twitter,I'm a 30yo dealing with Crohn's Disease. The abdominal pain and malnutrition are getting unbearable.,2026-02-24T23:52:09.117259,
+P_0173,anon_0f003bd6,Twitter,"Anyone else taking cosentyx for Psoriasis? I feel terrible today, dealing with itching.",2025-04-28T14:52:09.117304,
+P_0174,anon_945f88fa,Forum,"Hello from Toronto! I've been managing my Type 2 Diabetes for years, mostly struggling with frequent urination. Considering switching to glipizide.",2025-11-23T15:52:09.117347,
+P_0175,anon_61e162a8,Reddit,Being treated for Type 2 Diabetes. Does glipizide really help with frequent urination? I can't take this anymore.,2025-08-03T15:52:09.117388,New York
+P_0176,anon_c79e5aaf,Twitter,Being treated for Rheumatoid Arthritis. Does humira really help with swelling? I can't take this anymore.,2025-10-26T05:52:09.117436,San Antonio
+P_0177,anon_87855d45,Forum,"Anyone else taking advair for Asthma? I feel terrible today, dealing with coughing.",2025-11-07T20:52:09.117475,Toronto
+P_0178,anon_e99d4528,Forum,Being treated for Crohn's Disease. Does prednisone really help with severe diarrhea? I can't take this anymore.,2025-10-07T11:52:09.117536,Houston
+P_0179,anon_0c804545,Twitter,"Hello from London! I've been managing my Psoriasis for years, mostly struggling with soreness. Considering switching to methotrexate.",2026-03-31T07:52:09.117580,
+P_0180,anon_5711b834,Twitter,"Hello from Chennai! I've been managing my Rheumatoid Arthritis for years, mostly struggling with swelling. Considering switching to methotrexate.",2026-02-17T18:52:09.117631,Chennai
+P_0181,anon_80a19121,Twitter,"Hello from Chennai! I've been managing my Type 2 Diabetes for years, mostly struggling with thirsty. Considering switching to metformin.",2025-06-02T07:52:09.117673,Chennai
+P_0182,anon_b8ecf8de,Reddit,Just got diagnosed with Psoriasis. I'm from Houston. Feeling overwhelmed by the itching. Started cosentyx today.,2025-09-30T06:52:09.117717,Houston
+P_0183,anon_0fba31bb,Twitter,Just got diagnosed with Crohn's Disease. I'm from Chicago. Feeling overwhelmed by the abdominal pain. Started remicade today.,2025-04-29T19:52:09.117762,Chicago
+P_0184,anon_fa199bf9,Forum,Being treated for Type 2 Diabetes. Does insulin really help with thirsty? I can't take this anymore.,2025-04-21T20:52:09.117804,London
+P_0185,anon_63894a0f,Reddit,"Anyone else taking humira for Psoriasis? I feel terrible today, dealing with itching.",2025-07-03T08:52:09.117848,
+P_0186,anon_0c228690,Twitter,Being treated for Asthma. Does advair really help with chest tightness? I can't take this anymore.,2026-03-25T20:52:09.117888,London
+P_0187,anon_dbe39d4c,Forum,"Hello from Houston! I've been managing my Crohn's Disease for years, mostly struggling with weight loss. Considering switching to mesalamine.",2025-11-04T08:52:09.117930,
+P_0188,anon_17638a87,Reddit,"Hello from San Antonio! I've been managing my Psoriasis for years, mostly struggling with red patches. Considering switching to cosentyx.",2025-08-03T14:52:09.117983,
+P_0189,anon_b9f0846d,Twitter,"Anyone else taking insulin for Type 2 Diabetes? I feel terrible today, dealing with fatigue.",2026-03-18T16:52:09.118034,San Jose
+P_0190,anon_68a3f020,Forum,"Anyone else taking copaxone for Multiple Sclerosis? I feel terrible today, dealing with walking difficulties.",2026-02-14T09:52:09.118078,San Jose
+P_0191,anon_1db07578,Twitter,Being treated for Psoriasis. Does cosentyx really help with red patches? I can't take this anymore.,2026-03-08T00:52:09.118119,
+P_0192,anon_aae52f45,Reddit,"Anyone else taking humira for Rheumatoid Arthritis? I feel terrible today, dealing with joint pain.",2025-09-19T10:52:09.118157,
+P_0193,anon_14e829e3,Twitter,"Anyone else taking humira for Rheumatoid Arthritis? I feel terrible today, dealing with fatigue.",2025-09-23T21:52:09.118245,
+P_0194,anon_64e156e9,Forum,Being treated for Multiple Sclerosis. Does copaxone really help with numbness? I can't take this anymore.,2025-07-25T03:52:09.118290,San Diego
+P_0195,anon_e86806b4,Twitter,"Anyone else taking copaxone for Multiple Sclerosis? I feel terrible today, dealing with fatigue.",2025-12-04T07:52:09.118329,
+P_0196,anon_2ea6c3d1,Reddit,"Hello from Phoenix! I've been managing my Asthma for years, mostly struggling with coughing. Considering switching to advair.",2025-10-10T07:52:09.118373,Phoenix
+P_0197,anon_331cfb79,Forum,I'm a 68yo dealing with Hypertension. The headaches and nosebleeds are getting unbearable.,2025-11-02T15:52:09.118423,
+P_0198,anon_87584089,Reddit,"Hello from Chicago! I've been managing my Multiple Sclerosis for years, mostly struggling with walking difficulties. Considering switching to ocrevus.",2026-03-28T16:52:09.118462,Chicago
+P_0199,anon_18f3d1cd,Twitter,Just got diagnosed with Type 2 Diabetes. I'm from Chicago. Feeling overwhelmed by the weight loss. Started glipizide today.,2025-09-16T05:52:09.118501,Chicago

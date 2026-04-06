@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+pydantic
+faker
+pandas
+scikit-learn
+spacy
+textblob
